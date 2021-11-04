@@ -1,5 +1,7 @@
 
-## Getting Started with Database Development/Connection
+## Getting Started with Database Development
+
+### Connection
 
 #### STEP 1) Make an account on Mongo Cloud Atlas 
 <img width="700" alt="Screen Shot 2021-09-19 at 5 25 04 PM" src="./public/Mongo.png">
@@ -18,3 +20,8 @@
 docker-compose.yml: DB=YOUR CONNECTION STRING
 
 start_server.sh: export DB=YOUR CONNECTION STRING
+
+### Database Setup
+
+
+Screenshots go here
