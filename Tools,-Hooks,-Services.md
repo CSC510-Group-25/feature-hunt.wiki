@@ -38,3 +38,4 @@ Coveralls
 ![](https://raw.githubusercontent.com/CSC510-Group-25/feature-hunt/group25-improvements/docs/group25-tools/Screenshot%202021-11-03%20tools.png)
 ![](https://raw.githubusercontent.com/CSC510-Group-25/feature-hunt/group25-improvements/docs/group25-tools/Screenshot%202021-11-03%20installed%20apps.png)
 ![](https://raw.githubusercontent.com/CSC510-Group-25/feature-hunt/group25-improvements/docs/group25-tools/Screenshot%202021-11-04%20codeql.png)
+![](https://raw.githubusercontent.com/CSC510-Group-25/feature-hunt/group25-improvements/docs/group25-tools/Screenshot%202021-11-04%20codacy.png)
