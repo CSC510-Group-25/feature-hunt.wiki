@@ -6,6 +6,8 @@ We used [Heroku](https://www.heroku.com/) to deploy the backend of Feature-Hunt.
 ### Development
 When using docker, your backend will be built on localhost:5000. For developing the backend locally, change the `baseUrl` to be `const baseUrl = 'http://localhost:5000/';` in Service.js.
 
+Also modify: test_config.py in /test folder
+
 ### Production
 To either test the deployment or keep Netlify using Heroku, change the `baseUrl` to be `const baseUrl = "https://damp-citadel-25681.herokuapp.com/";` in Service.js.
 
