@@ -11,8 +11,8 @@ See all bot comments and checks.
 
 ## Webhooks
 
+Codacy  
 Snyk  
-Codacy
 
 ## Tools
 
@@ -30,7 +30,9 @@ utterances
 
 CodeQL  
 Coveralls  
-
+Pylint  
+Build  
+Test  
 
 
 ### Screenshots
